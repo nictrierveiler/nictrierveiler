@@ -1,7 +1,7 @@
 # Olá!
 
 <!-- saudacao -->
-🌙 Boa noite! 🦉
+🌤️ Boa tarde, seja bem-vindo!
 <!-- /saudacao -->
 
 Seja bem-vindo ao meu perfil!
